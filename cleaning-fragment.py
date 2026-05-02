@@ -1,3 +1,7 @@
+#The only remaining fragment of my cleaning code.  This is a very early draft, and the data cleaning process
+#was done with a mix of manual/excel-based techniques and programs like this.  Unfortunately the original data
+#that this was applied to was lost, so I am only posting it here for conservation purposes.
+
 import pandas as pd
 import numpy as np
 pd.set_option('display.max_rows', 20)
